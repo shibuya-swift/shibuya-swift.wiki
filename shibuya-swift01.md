@@ -8,16 +8,16 @@ http://connpass.com/event/19306
 ## 内容
 
 
-内容 | 担当者 | タイトル
----- | ---- | ----
-Talk(15分枠)| @nakajijapan | [Diversity is Good](https://speakerdeck.com/nakajijapan/diversity-is-good)
-| @fumiya_sakai_37| 
-| @susieyy | [MVVMをベースに複雑な振る舞いを しっかり把握できるアプリ開発](https://speakerdeck.com/susieyy/mvvmwobesunifu-za-nazhen-ruwu-iwo-situkariba-wo-dekiruapurikai-fa)
-| @akio0911 | [Swiftでの関数型プログラミングについて考えていること](http://www.slideshare.net/akio0911/swift-53368111)
+ 担当者 | タイトル
+ ---- | ----
+@nakajijapan | [Diversity is Good](https://speakerdeck.com/nakajijapan/diversity-is-good)
+@fumiya_sakai_37| 
+@susieyy | [MVVMをベースに複雑な振る舞いを しっかり把握できるアプリ開発](https://speakerdeck.com/susieyy/mvvmwobesunifu-za-nazhen-ruwu-iwo-situkariba-wo-dekiruapurikai-fa)
+@akio0911 | [Swiftでの関数型プログラミングについて考えていること](http://www.slideshare.net/akio0911/swift-53368111)
 LT(５分枠)| @kichikuchi |
-| @kurotaky | [Automated everyday simple task with OSX Apps](https://speakerdeck.com/kurotaky/automated-everyday-simple-task-with-osx-apps)
-| @daisuke0131 |
-| @_shingt | [Server-Side Swift](https://speakerdeck.com/_shingt/server-side-swift-question)
-| @Ridwy | [How to improve Type-safety in your Objective-C code](http://www.slideshare.net/chiharunameki/how-to-improve-typesafety-in-your-objectivec-code)
+@kurotaky | [Automated everyday simple task with OSX Apps](https://speakerdeck.com/kurotaky/automated-everyday-simple-task-with-osx-apps)
+@daisuke0131 | [Let's Start Swift Open Source Activity.](http://www.slideshare.net/daisukeyamashita180/lets-start-swift-open-source-activity)
+@_shingt | [Server-Side Swift](https://speakerdeck.com/_shingt/server-side-swift-question)
+@Ridwy | [How to improve Type-safety in your Objective-C code](http://www.slideshare.net/chiharunameki/how-to-improve-typesafety-in-your-objectivec-code)
 
 
