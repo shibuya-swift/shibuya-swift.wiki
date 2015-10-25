@@ -1,11 +1,7 @@
+# shibuya.swift 01
 
-
-
-## 場所
-
+## イベント詳細
 http://connpass.com/event/19306
-
-## 内容
 
 ### 15分枠
 
