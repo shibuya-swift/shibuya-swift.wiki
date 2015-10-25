@@ -20,7 +20,7 @@ http://connpass.com/event/19306
 
  担当者 | タイトル
  ---- | ----
-@kichikuchi |
+@kichikuchi | [GameplayKit, GKRandomSource, GKRandomDistribution](https://speakerdeck.com/kichikuchi/gameplaykit-gkrandomsource-gkrandomdistribution)
 @kurotaky | [Automated everyday simple task with OSX Apps](https://speakerdeck.com/kurotaky/automated-everyday-simple-task-with-osx-apps)
 @daisuke0131 | [Let's Start Swift Open Source Activity.](http://www.slideshare.net/daisukeyamashita180/lets-start-swift-open-source-activity)
 @_shingt | [Server-Side Swift](https://speakerdeck.com/_shingt/server-side-swift-question)
