@@ -8,7 +8,7 @@ http://connpass.com/event/19306
  担当者 | タイトル
  ---- | ----
 @nakajijapan | [Diversity is Good](https://speakerdeck.com/nakajijapan/diversity-is-good)
-@fumiya_sakai_37| 
+@fumiya_sakai_37| [デザインにこだわったUIの事始め(3) ](https://speakerdeck.com/fumiyasac/dezainnikodawatutauifalseshi-shi-me-3)
 @susieyy | [MVVMをベースに複雑な振る舞いを しっかり把握できるアプリ開発](https://speakerdeck.com/susieyy/mvvmwobesunifu-za-nazhen-ruwu-iwo-situkariba-wo-dekiruapurikai-fa)
 @akio0911 | [Swiftでの関数型プログラミングについて考えていること](http://www.slideshare.net/akio0911/swift-53368111)
 
