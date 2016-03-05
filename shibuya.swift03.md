@@ -20,5 +20,5 @@ akatsuki174 | [QUICKはいいぞ](https://speakerdeck.com/akatsuki174/quickhaiiz
 misyobun | [UNBOX](https://speakerdeck.com/misyobun/unbox)
 kazu0620 | -
 r-fujiwara | [パンが無ければ お菓子を食べ続けることが出来るのか Swift と マリー・アントワ◯ットを 用いて検証してみる](https://speakerdeck.com/rfujiwara38/pangawu-kereba-oguo-zi-woshi-besok-kerukotogachu-lai-rufalseka-swift-to-mariantowaotutowo-yong-itejian-zheng-sitemiru)
-mogmet | -
+mogmet | [watchOS2のTimetravelのタップした情報取得について発表してきた](http://www.slideshare.net/mogmet/watchos2-gettimetravelcomplicationinformation)
 niwatako | -
