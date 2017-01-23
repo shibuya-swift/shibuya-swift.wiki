@@ -8,7 +8,7 @@ https://shibuya-swift.connpass.com/event/42712/
 担当者 | タイトル
 ---- | ----
 yuky_az | [MetalでiOSアプリに宿る生命](https://speakerdeck.com/yukinaga/metaldeiosapurinisu-rusheng-ming)
-Motoki Narita | [hoge]()
+Motoki Narita | 結婚式アプリを作成した話
 
 
 ### 5分枠
